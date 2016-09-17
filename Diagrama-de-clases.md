@@ -1,1 +1,1 @@
-![](http://photos1.blogger.com/blogger/539/1818/1600/diagrama.jpg)
+![](http://1.bp.blogspot.com/_WN7v-RkApUc/TQADbiXIeAI/AAAAAAAAAB8/bHB-O5cZCoU/s1600/diagrama+de+clases%2528modificado%2529.png)
